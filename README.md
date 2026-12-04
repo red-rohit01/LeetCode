@@ -1459,6 +1459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4209-palindromic-path-queries-in-a-tree](https://github.com/red-rohit01/LeetCode/tree/master/4209-palindromic-path-queries-in-a-tree) |
 | [4216-weighted-word-mapping](https://github.com/red-rohit01/LeetCode/tree/master/4216-weighted-word-mapping) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/red-rohit01/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
+| [4264-first-matching-character-from-both-ends](https://github.com/red-rohit01/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## Tree
 |  |
 | ------- |
@@ -1618,6 +1619,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3973-flip-square-submatrix-vertically](https://github.com/red-rohit01/LeetCode/tree/master/3973-flip-square-submatrix-vertically) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/red-rohit01/LeetCode/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/red-rohit01/LeetCode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
+| [4264-first-matching-character-from-both-ends](https://github.com/red-rohit01/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
 | ------- |
