@@ -1471,6 +1471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4216-weighted-word-mapping](https://github.com/red-rohit01/LeetCode/tree/master/4216-weighted-word-mapping) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/red-rohit01/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/red-rohit01/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4346-subsequence-after-one-replacement) |
 ## Tree
 |  |
 | ------- |
@@ -1631,6 +1632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/red-rohit01/LeetCode/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/red-rohit01/LeetCode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4264-first-matching-character-from-both-ends](https://github.com/red-rohit01/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4346-subsequence-after-one-replacement) |
 ## String Matching
 |  |
 | ------- |
