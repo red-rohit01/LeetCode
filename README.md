@@ -508,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4075-count-subarrays-with-majority-element-ii](https://github.com/red-rohit01/LeetCode/tree/master/4075-count-subarrays-with-majority-element-ii) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/red-rohit01/LeetCode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/red-rohit01/LeetCode/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/red-rohit01/LeetCode/tree/master/4107-find-missing-elements) |
 | [4115-minimum-distance-between-three-equal-elements-i](https://github.com/red-rohit01/LeetCode/tree/master/4115-minimum-distance-between-three-equal-elements-i) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/red-rohit01/LeetCode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
@@ -882,6 +883,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/red-rohit01/LeetCode/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/red-rohit01/LeetCode/tree/master/4078-maximum-alternating-sum-of-squares) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/red-rohit01/LeetCode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4147-minimum-cost-to-acquire-required-items](https://github.com/red-rohit01/LeetCode/tree/master/4147-minimum-cost-to-acquire-required-items) |
 ## Hash Table
 |  |
@@ -1278,6 +1280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3967-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/red-rohit01/LeetCode/tree/master/3967-earliest-finish-time-for-land-and-water-rides-ii) |
 | [3982-maximum-walls-destroyed-by-robots](https://github.com/red-rohit01/LeetCode/tree/master/3982-maximum-walls-destroyed-by-robots) |
 | [4078-maximum-alternating-sum-of-squares](https://github.com/red-rohit01/LeetCode/tree/master/4078-maximum-alternating-sum-of-squares) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4107-find-missing-elements](https://github.com/red-rohit01/LeetCode/tree/master/4107-find-missing-elements) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/red-rohit01/LeetCode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
 | [4257-sum-of-sortable-integers](https://github.com/red-rohit01/LeetCode/tree/master/4257-sum-of-sortable-integers) |
@@ -1912,6 +1915,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3995-gcd-of-odd-and-even-sums](https://github.com/red-rohit01/LeetCode/tree/master/3995-gcd-of-odd-and-even-sums) |
 | [4057-total-waviness-of-numbers-in-range-i](https://github.com/red-rohit01/LeetCode/tree/master/4057-total-waviness-of-numbers-in-range-i) |
 | [4084-maximize-sum-of-squares-of-digits](https://github.com/red-rohit01/LeetCode/tree/master/4084-maximize-sum-of-squares-of-digits) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/red-rohit01/LeetCode/tree/master/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4128-total-waviness-of-numbers-in-range-ii](https://github.com/red-rohit01/LeetCode/tree/master/4128-total-waviness-of-numbers-in-range-ii) |
 | [4135-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/red-rohit01/LeetCode/tree/master/4135-concatenate-non-zero-digits-and-multiply-by-sum-i) |
