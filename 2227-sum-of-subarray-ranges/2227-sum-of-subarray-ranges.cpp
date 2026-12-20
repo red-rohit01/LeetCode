@@ -1,7 +1,7 @@
 class Solution {
 public:
     long long subArrayRanges(vector<int>& nums) {
-        int n = nums.size();
+        int n=nums.size();
         long long ans=0;
         stack<int>st;
         for(int i=0;i<=n;++i)
