@@ -1,5 +1,9 @@
 class Solution {
 public:
+    // Instead of generating every substring and calculating its appeal separately, we calculate how much each character contributes to the total appeal.
+    // For a character at index i:
+    // We have (i - prev[c]) choices for the starting position.
+    // We have (n - i) choices for the ending position.
     long long appealSum(string s) {
         int n=s.size();
         vector<int>prev(26,-1);
