@@ -1495,6 +1495,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4216-weighted-word-mapping](https://github.com/red-rohit01/LeetCode/tree/master/4216-weighted-word-mapping) |
 | [4220-minimum-operations-to-sort-a-string](https://github.com/red-rohit01/LeetCode/tree/master/4220-minimum-operations-to-sort-a-string) |
 | [4264-first-matching-character-from-both-ends](https://github.com/red-rohit01/LeetCode/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/red-rohit01/LeetCode/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/red-rohit01/LeetCode/tree/master/4346-subsequence-after-one-replacement) |
 ## Tree
 |  |
@@ -1956,6 +1957,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4248-count-commas-in-range-ii](https://github.com/red-rohit01/LeetCode/tree/master/4248-count-commas-in-range-ii) |
 | [4257-sum-of-sortable-integers](https://github.com/red-rohit01/LeetCode/tree/master/4257-sum-of-sortable-integers) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/red-rohit01/LeetCode/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/red-rohit01/LeetCode/tree/master/4275-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
@@ -2254,6 +2256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4212-toggle-light-bulbs](https://github.com/red-rohit01/LeetCode/tree/master/4212-toggle-light-bulbs) |
 | [4216-weighted-word-mapping](https://github.com/red-rohit01/LeetCode/tree/master/4216-weighted-word-mapping) |
 | [4242-sum-of-gcd-of-formed-pairs](https://github.com/red-rohit01/LeetCode/tree/master/4242-sum-of-gcd-of-formed-pairs) |
+| [4275-traffic-signal-color](https://github.com/red-rohit01/LeetCode/tree/master/4275-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
