@@ -529,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4258-construct-uniform-parity-array-ii](https://github.com/red-rohit01/LeetCode/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/red-rohit01/LeetCode/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/red-rohit01/LeetCode/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/red-rohit01/LeetCode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -2191,6 +2192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4136-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/red-rohit01/LeetCode/tree/master/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [4284-smallest-stable-index-i](https://github.com/red-rohit01/LeetCode/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/red-rohit01/LeetCode/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/red-rohit01/LeetCode/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Monotonic Queue
 |  |
 | ------- |
