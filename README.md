@@ -463,6 +463,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/red-rohit01/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [3823-count-islands-with-total-value-divisible-by-k](https://github.com/red-rohit01/LeetCode/tree/master/3823-count-islands-with-total-value-divisible-by-k) |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/red-rohit01/LeetCode/tree/master/3824-number-of-unique-xor-triplets-i) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3827-implement-router](https://github.com/red-rohit01/LeetCode/tree/master/3827-implement-router) |
 | [3831-find-x-value-of-array-i](https://github.com/red-rohit01/LeetCode/tree/master/3831-find-x-value-of-array-i) |
 | [3835-count-partitions-with-max-min-difference-at-most-k](https://github.com/red-rohit01/LeetCode/tree/master/3835-count-partitions-with-max-min-difference-at-most-k) |
@@ -674,6 +675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/red-rohit01/LeetCode/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3786-longest-palindromic-subsequence-after-at-most-k-operations](https://github.com/red-rohit01/LeetCode/tree/master/3786-longest-palindromic-subsequence-after-at-most-k-operations) |
 | [3795-zero-array-transformation-iv](https://github.com/red-rohit01/LeetCode/tree/master/3795-zero-array-transformation-iv) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3831-find-x-value-of-array-i](https://github.com/red-rohit01/LeetCode/tree/master/3831-find-x-value-of-array-i) |
 | [3835-count-partitions-with-max-min-difference-at-most-k](https://github.com/red-rohit01/LeetCode/tree/master/3835-count-partitions-with-max-min-difference-at-most-k) |
 | [3842-number-of-ways-to-assign-edge-weights-ii](https://github.com/red-rohit01/LeetCode/tree/master/3842-number-of-ways-to-assign-edge-weights-ii) |
@@ -1728,6 +1730,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3744-minimum-operations-to-make-array-elements-zero](https://github.com/red-rohit01/LeetCode/tree/master/3744-minimum-operations-to-make-array-elements-zero) |
 | [3820-number-of-unique-xor-triplets-ii](https://github.com/red-rohit01/LeetCode/tree/master/3820-number-of-unique-xor-triplets-ii) |
 | [3824-number-of-unique-xor-triplets-i](https://github.com/red-rohit01/LeetCode/tree/master/3824-number-of-unique-xor-triplets-i) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-number-of-ways-to-assign-edge-weights-ii](https://github.com/red-rohit01/LeetCode/tree/master/3842-number-of-ways-to-assign-edge-weights-ii) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/red-rohit01/LeetCode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/red-rohit01/LeetCode/tree/master/3852-path-existence-queries-in-a-graph-ii) |
@@ -2609,6 +2612,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0691-stickers-to-spell-word](https://github.com/red-rohit01/LeetCode/tree/master/0691-stickers-to-spell-word) |
 | [3649-minimum-time-to-break-locks-i](https://github.com/red-rohit01/LeetCode/tree/master/3649-minimum-time-to-break-locks-i) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3851-find-sum-of-array-product-of-magical-sequences](https://github.com/red-rohit01/LeetCode/tree/master/3851-find-sum-of-array-product-of-magical-sequences) |
 ## Trie
 |  |
@@ -2661,6 +2665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2090-number-of-ways-to-arrive-at-destination](https://github.com/red-rohit01/LeetCode/tree/master/2090-number-of-ways-to-arrive-at-destination) |
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/red-rohit01/LeetCode/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2246-maximum-employees-to-be-invited-to-a-meeting](https://github.com/red-rohit01/LeetCode/tree/master/2246-maximum-employees-to-be-invited-to-a-meeting) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3919-network-recovery-pathways](https://github.com/red-rohit01/LeetCode/tree/master/3919-network-recovery-pathways) |
 ## Design
 |  |
@@ -2826,6 +2831,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3238-minimum-cost-to-convert-string-ii](https://github.com/red-rohit01/LeetCode/tree/master/3238-minimum-cost-to-convert-string-ii) |
 | [3558-find-a-safe-walk-through-a-grid](https://github.com/red-rohit01/LeetCode/tree/master/3558-find-a-safe-walk-through-a-grid) |
 | [3561-remove-methods-from-project](https://github.com/red-rohit01/LeetCode/tree/master/3561-remove-methods-from-project) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/red-rohit01/LeetCode/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3838-path-existence-queries-in-a-graph-i](https://github.com/red-rohit01/LeetCode/tree/master/3838-path-existence-queries-in-a-graph-i) |
 | [3852-path-existence-queries-in-a-graph-ii](https://github.com/red-rohit01/LeetCode/tree/master/3852-path-existence-queries-in-a-graph-ii) |
 | [3887-minimum-cost-path-with-edge-reversals](https://github.com/red-rohit01/LeetCode/tree/master/3887-minimum-cost-path-with-edge-reversals) |
