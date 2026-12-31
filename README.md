@@ -2828,6 +2828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/red-rohit01/LeetCode/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [1916-find-center-of-star-graph](https://github.com/red-rohit01/LeetCode/tree/master/1916-find-center-of-star-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/red-rohit01/LeetCode/tree/master/2201-valid-arrangement-of-pairs) |
 | [2582-minimum-score-of-a-path-between-two-cities](https://github.com/red-rohit01/LeetCode/tree/master/2582-minimum-score-of-a-path-between-two-cities) |
 | [2793-count-the-number-of-complete-components](https://github.com/red-rohit01/LeetCode/tree/master/2793-count-the-number-of-complete-components) |
